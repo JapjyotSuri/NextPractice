@@ -1,0 +1,21 @@
+export default function ComplexDashboardLayout({
+  children,
+  users,
+  revenue,
+}: {
+  children: React.ReactNode;
+  users: React.ReactNode;
+  revenue: React.ReactNode;
+}) {
+  return (
+    <div>
+      <div>{children}</div>
+      <div style={{ display: "flex" }}>
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          <div>{users}</div>
+          <div>{revenue}</div>
+        </div>
+      </div>
+    </div>
+  );
+}

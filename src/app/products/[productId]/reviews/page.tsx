@@ -1,5 +1,3 @@
-import notFound from "@/app/not-found";
-
 export default async function ReviewListing(){
     
     return <>
